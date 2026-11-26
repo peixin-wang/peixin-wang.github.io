@@ -48,6 +48,9 @@ Previously, I was a postdoctoral researcher at **University of Oxford** and **Na
     <div class="pub2-venue">
       Advances in Neural Information Processing Systems (NeurIPS), 2026. <strong>CCF-A</strong>.
     </div>
+     <div class="pub2-links">
+      <a href="https://arxiv.org/abs/2611.33813">arXiv</a> 
+    </div>
   </div>
 
 
