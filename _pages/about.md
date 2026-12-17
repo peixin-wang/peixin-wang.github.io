@@ -37,6 +37,20 @@ Previously, I was a postdoctoral researcher at **University of Oxford** and **Na
 
 <div class="pub2-list">
 
+
+  <div class="pub2-item">
+    <div class="pub2-title-line">
+      <span class="pub2-badge">ICLR 2027</span>
+      <span class="pub2-title">Neural Barrier Functions as Guardrails for Adaptive Chain-of-Thought Steering</span>
+    </div>
+    <div class="pub2-authors">
+      Jianhao Bai, <strong>Peixin Wang</strong><span style="font-size: 1.25em; font-weight: 700; vertical-align: super; line-height: 0;">*</span>, Zhou Zhou, Quan Zhang, Si Liu, and Min Zhang.
+    </div>
+    <div class="pub2-venue">
+      The Fifteenth International Conference on Learning Representations (ICLR), 2027. <strong>CCF-A</strong>. <strong>Accepted</strong>.
+    </div>
+  </div>
+
   <div class="pub2-item">
     <div class="pub2-title-line">
       <span class="pub2-badge">NeurIPS 2026</span>
@@ -49,8 +63,9 @@ Previously, I was a postdoctoral researcher at **University of Oxford** and **Na
       Advances in Neural Information Processing Systems (NeurIPS), 2026. <strong>CCF-A</strong>.
     </div>
      <div class="pub2-links">
-      <a href="https://arxiv.org/abs/2611.33813">arXiv</a> 
+      <a href="https://arxiv.org/abs/2611.33813">arXiv</a> · <a href="https://openreview.net/pdf?id=fMUyPAggFz">Published version</a>  
     </div>
+    
   </div>
 
 
