@@ -51,7 +51,7 @@ Previously, I was a postdoctoral researcher at **University of Oxford** and **Na
     </div>
   </div>
 
-    <div class="pub2-item">
+  <div class="pub2-item">
     <div class="pub2-title-line">
       <span class="pub2-badge">ICLR 2027</span>
       <span class="pub2-title">The Anchoring Effect of Attention Sinks</span>
