@@ -51,6 +51,21 @@ Previously, I was a postdoctoral researcher at **University of Oxford** and **Na
     </div>
   </div>
 
+    <div class="pub2-item">
+    <div class="pub2-title-line">
+      <span class="pub2-badge">ICLR 2027</span>
+      <span class="pub2-title">The Anchoring Effect of Attention Sinks</span>
+    </div>
+    <div class="pub2-authors">
+      Han Sun, Linzhao Jia, Zhen Sun, Donghan Liu, Zongmin Zhang, Yifan Li, Zhicheng Fang, Qin Li, <strong>Peixin Wang</strong><span style="font-size: 1.25em; font-weight: 700; vertical-align: super; line-height: 0;"></span>, and Min Zhang.
+    </div>
+    <div class="pub2-venue">
+      The Fifteenth International Conference on Learning Representations (ICLR), 2027. <strong>CCF-A</strong>. <strong>Accepted</strong>.
+    </div>
+  </div>
+
+  
+
   <div class="pub2-item">
     <div class="pub2-title-line">
       <span class="pub2-badge">NeurIPS 2026</span>
